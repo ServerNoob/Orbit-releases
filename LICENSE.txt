@@ -18,9 +18,9 @@ You may not:
 The AirDrop bridge (the airdrop-bridge folder) is not covered by this license. It is
 released under the MIT License; see airdrop-bridge\LICENSE.txt.
 
-Orbit comes with third-party components (Microsoft WebView2, QRCoder and the Windows
-Community Toolkit notifications library), which are covered by their own licenses,
-not by this one. See THIRD-PARTY-NOTICES.txt.
+Orbit comes with third-party components (Microsoft WebView2 and a number of open-source
+Rust libraries), which are covered by their own licenses, not by this one. See
+THIRD-PARTY-NOTICES.txt.
 
 Orbit is not affiliated with, endorsed by or sponsored by Apple Inc. or Microsoft
 Corporation. iPhone, AirDrop and iMessage are trademarks of Apple Inc.
