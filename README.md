@@ -22,7 +22,6 @@ Nothing to install on your iPhone: pair it once over Bluetooth.
 ## Requirements
 
 - Windows 10 (version 2004 or later) or Windows 11, 64-bit, with Bluetooth
-- [.NET 8 Desktop Runtime and ASP.NET Core Runtime](https://dotnet.microsoft.com/download/dotnet/8.0). Windows offers to install them the first time you open Orbit if they're missing.
 - WebView2 Runtime. It comes with Windows 11.
 - For AirDrop: a small Linux computer with a compatible Wi-Fi adapter. See `airdrop-bridge\README.md` in the download.
 
